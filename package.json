@@ -1,0 +1,15 @@
+{
+  "name": "mcp-read-runner",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only MCP calls with per-account queues, duplicate suppression and resumable pagination.",
+  "type": "module",
+  "exports": "./index.mjs",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "test": "node --test",
+    "demo": "node examples/inbox.mjs"
+  }
+}
